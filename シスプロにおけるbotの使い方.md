@@ -4,7 +4,6 @@
   - markdownの書き方は　　https://qiita.com/Minalinsky_1911/items/b684cfabe0f2fde0c67b
 
 ## 以下botのコマンドについて
-### 全てのコマンドは@comhelperをつけることで実行できます。　　
 
 - ____を見せて
   - 
