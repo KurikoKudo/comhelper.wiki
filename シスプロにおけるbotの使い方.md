@@ -1,6 +1,7 @@
 ## 必ずやって欲しいこと！
  - 仕様書などのドキュメント管理をproject root/docsで行う
  - 仕様書などのドキュメントは markdown　で記述する
+  - markdownの書き方は　　https://qiita.com/Minalinsky_1911/items/b684cfabe0f2fde0c67b
 
 ## 以下botのコマンドについて
 ### 全てのコマンドは@comhelperをつけることで実行できます。
