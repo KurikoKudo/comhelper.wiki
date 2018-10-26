@@ -2,11 +2,25 @@
  - 仕様書などのドキュメント管理をproject root/docsで行う
  - 仕様書などのドキュメントは markdown　で記述する
 
-## markdownとは？
+## markdown記法とは？
+プレーンテキストをある程度見栄えのするHTML文書へ変換できるフォーマット
+githubやslackでも使われている
 
-  - markdownの書き方は　　https://qiita.com/Minalinsky_1911/items/b684cfabe0f2fde0c67b
+--> # や * などの記号を使うことで、簡単に見栄えのよいテキストを書くことができる！！
 
-## 以下botのコマンドについて  
+- markdownの書き方は以下を参考に、、、
+  - https://qiita.com/Minalinsky_1911/items/b684cfabe0f2fde0c67b
+  - https://qiita.com/tbpgr/items/989c6badefff69377da7
+
+
+# 研究協力のお願いについて、、
+
+Slackbotを使ったPBLにおけるコミュニケーション支援の研究をしています。  
+具体的には、slack上での成果物（仕様書などのドキュメント）に関する議論を、  
+Gitへのcommitという形で紐付けたいという研究です。
+slack上で議論をする際は、活用のご協力よろしくお願いいたします！
+
+## 以下botのコマンドについて（後でSlackにこっそり追加しますね、、、）  
 
 #### 全てのコマンドは@comhelper をつけて実行してください  
 - ___を見せて
